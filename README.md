@@ -6,6 +6,8 @@ Email: Russadillon@gmail.com
 
 LinkedIn: [Russell Dillon](https://www.linkedin.com/in/russelldillon1/)
 
+Full Portfolio: [Portfolio](https://github.com/Russ-Py/Russ-Py/Portfolio)
+
 ### Certifications and Credentials
 
 Google Certified AI Professional: Trained in usage of AI tools to increase productivity, analyze data, and brainstorming and planning. Credential ID: MBYSYUK4V3KC, [Credential URL](https://www.coursera.org/account/accomplishments/professional-cert/certificate/MBYSYUK4V3KC)
