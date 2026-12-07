@@ -6,7 +6,7 @@ Email: Russadillon@gmail.com
 
 LinkedIn: [Russell Dillon](https://www.linkedin.com/in/russelldillon1/)
 
-Full Portfolio: [Portfolio](https://github.com/Russ-Py/Russ-Py/Portfolio)
+Full Portfolio: [Portfolio](https://github.com/Russ-Py/Portfolio)
 
 ### Certifications and Credentials
 
